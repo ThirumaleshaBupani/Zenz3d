@@ -1,0 +1,191 @@
+/* Contra Creative Agency Business HTML-5 Template */
+
+/*** 
+
+====================================================================
+	Main Footer
+====================================================================
+
+***/
+
+.main-footer{
+	position:relative;
+	background: var(--main-color);
+	background: linear-gradient(70deg, #12DAF7, #0456A5, #0C1A77);
+
+}
+
+.main-footer .widgets-section{
+	position:relative;
+	padding:30px 0px 30px;
+}
+
+.main-footer .footer-column{
+	position:relative;
+}
+
+.footer-text{
+	position:relative;
+	font-size:18px;
+	line-height:28px;
+	color: var(--white-color);
+}
+
+.main-footer h2{
+	position:relative;
+	font-size:40px;
+	font-weight:400;
+	line-height:70px;
+	/* margin-top:50px; */
+	color: var(--white-color);
+}
+
+.main-footer h2 a{
+	position:relative;
+	color: var(--white-color);
+	border-bottom:2px solid var(--white-color);
+}
+
+.footer_socials{
+	position:relative;
+	margin-top:15px;
+}
+
+.footer_socials li{
+	position:relative;
+	margin-right:15px;
+	display:inline-block;
+}
+
+.footer_socials li a{
+	position:relative;
+	font-size:18px;
+	font-weight:400;
+	color: var(--white-color);
+}
+
+.footer_socials li i{
+	position:relative;
+	transform:rotate(45deg);
+	display:inline-block;
+	-webkit-transition:all 300ms ease;
+	-moz-transition:all 300ms ease;
+	-ms-transition:all 300ms ease;
+	-o-transition:all 300ms ease;
+	transition:all 300ms ease;
+}
+
+.footer_socials li a:hover i{
+	transform:rotate(0deg);
+}
+
+.footer_socials li:last-child{
+	margin-right:0px;
+}
+
+/* Footer Navs */
+
+.footer_navs{
+	position:relative;
+}
+
+.footer_navs li{
+	position:relative;
+	border-top: 1px solid rgba(var(--white-color-rgb), 0.20);
+}
+
+.footer_navs li:last-child{
+	border-bottom: 1px solid rgba(var(--white-color-rgb), 0.20);
+}
+
+.footer_navs li a{
+	position:relative;
+	font-size:18px;
+	display:block;
+	font-weight:400;
+	padding:18px 0px;
+	color: var(--white-color);
+}
+
+.footer_navs li a i{
+	position:absolute;
+	right:0px;
+	transform:rotate(45deg);
+	-webkit-transition:all 300ms ease;
+	-moz-transition:all 300ms ease;
+	-ms-transition:all 300ms ease;
+	-o-transition:all 300ms ease;
+	transition:all 300ms ease;
+}
+
+.footer_navs li a:hover i{
+	transform:rotate(0deg);
+}
+
+.footer-bottom {
+    position: relative;
+    padding: 15px 0px;
+    background-color: var(--color-four);
+    display: flex;
+    justify-content: space-between; /* Aligns the elements */
+    align-items: center;     /* Centers the content vertically */
+}
+
+.footer_copyright {
+    position: relative;
+    font-size: 20px;
+    color: var(--white-color);
+    text-align: center;      /* Ensures text is centered within the div */
+}
+
+.footer_copyright a{
+	color: white;
+}
+
+.backtop {
+    position: absolute;
+	right: 0;
+}
+
+
+.go-top_top{
+	position:relative;
+	font-size:20px;
+	cursor:pointer;
+	color:var(--white-color);
+}
+
+.go-top_top i{
+	position:relative;
+	width:80px;
+	height:40px;
+	line-height:38px;
+	margin-left:10px;
+	text-align:center;
+	display:inline-block;
+	color:var(--white-color);
+	border: 1px solid rgba(var(--white-color-rgb), 1);
+}
+
+
+
+
+
+
+
+/* Reset rotation and styling for only Facebook and Instagram icons */
+.footer_socials li a .fa-facebook-f,
+.footer_socials li a .fa-instagram {
+    transform: none !important; /* Remove rotation */
+    font-style: normal; /* Ensure standard font style */
+    font-size: 20px; /* Keep icon size consistent */
+    vertical-align: middle; /* Align icons with text */
+    transition: none; /* Disable animations */
+	margin-left: 20px;
+}
+
+/* Ensure hover behavior does not rotate these icons */
+.footer_socials li a:hover .fa-facebook-f,
+.footer_socials li a:hover .fa-instagram {
+    transform: none !important; /* No rotation on hover */
+}

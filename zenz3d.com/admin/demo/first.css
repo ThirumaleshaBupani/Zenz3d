@@ -1,0 +1,37 @@
+/* style.css */
+
+/* Basic Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Alert Message */
+.alert {
+    position: fixed;
+    top: 20px; /* Position from the top */
+    left: 50%;
+    transform: translateX(-50%); /* Center horizontally */
+    padding: 15px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    z-index: 1000; /* Ensure it's on top of other content */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: none; /* Initially hidden */
+}
+
+.alert.error {
+    background-color: #f44336; /* Red background for errors */
+}
+
+.alert.success {
+    background-color: #4CAF50; /* Green background for success */
+}
+
+/* Form Styling */
+form {
+    padding: 50px;
+}
